@@ -63,7 +63,6 @@ An inquiry project that analyzes and visualizes **metropolitan overcrowding and 
 *Selected private repositories I'm cleaning up and preparing to open.*
 
 - **minecraftstatus** — `Python` `Docker` — Discord bot for real-time monitoring and incident alerts on Minecraft's official infrastructure and servers.
-- **fsd** — `Python` `YOLOv8` — Autonomous-driving perception experiment: lane detection (polynomial fitting + DBSCAN) and object tracking.
 - **promptlyX** — `Python` — CLI tool that quantitatively compares and measures output quality before and after prompt structuring.
 
 ---
